@@ -9,7 +9,6 @@ const Home = () => {
   { value: 'vanilla', label: 'Vanilla' },
 ];
 
-
   return (
     <div>
       <Navbar/>
