@@ -4,6 +4,7 @@ import { FaUser  } from "react-icons/fa";
 import { RiSettings3Fill } from "react-icons/ri";
 
 const Navbar = () => {
+  
   return (
     <>
      <div className="nav flex items-center justify-between px-[100px] h-[90px] border-b-[1px] border-gray-800">
