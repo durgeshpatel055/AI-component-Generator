@@ -22,6 +22,7 @@ const Home = () => {
         options={options}
       />
        </div>
+       
         <div className="right w-[50%] h-[80vh] bg-[#434343] mt-5"></div>
     </div>
       
