@@ -6,6 +6,7 @@ import NoPage from "./pages/NoPage";
 
 
 const App = () => {
+  
   return (
     <>
       <BrowserRouter>
