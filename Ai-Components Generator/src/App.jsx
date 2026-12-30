@@ -4,6 +4,7 @@ import { BrowserRouter, Routes, Route } from "react-router";
 import Home from "./pages/Home";
 import NoPage from "./pages/NoPage";
 
+
 const App = () => {
   return (
     <>
